@@ -1,0 +1,106 @@
+/* The dark page and gold are Growth's, so the sites look related. */
+
+:root {
+  --page: #17130f;
+  --surface: #221c16;
+  --ink: #ece0c6;
+  --muted: #a7977c;
+  --line: #3b3027;
+  --gold: #c8962e;
+
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--page);
+  line-height: 1.5;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 10vh, 6rem) 1.25rem 4rem;
+}
+
+header {
+  margin-bottom: 3rem;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0;
+  line-height: 1.2;
+  font-family: Georgia, 'Palatino Linotype', 'Book Antiqua', serif;
+}
+
+h1 {
+  margin-bottom: 0.5rem;
+  font-size: clamp(2.5rem, 8vw, 3.5rem);
+  color: var(--gold);
+}
+
+h2 {
+  margin-bottom: 1rem;
+  font-size: 1.4rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+p {
+  margin: 0;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+/* Projects */
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  height: 100%;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--surface);
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.15s;
+}
+
+.project-card:hover {
+  border-color: var(--gold);
+}
+
+.project-card:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.project-host {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  color: var(--gold);
+  font-size: 0.9rem;
+}
