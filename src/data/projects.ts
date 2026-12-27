@@ -11,4 +11,9 @@ export const projects: Project[] = [
     description: 'A tabletop RPG. Make and track characters, read the rules, and run a game.',
     url: 'https://growth.findict.net',
   },
+  {
+    name: 'Blood on the Clocktower',
+    description: 'A site for Blood on the Clocktower, the social deduction game.',
+    url: 'https://botc.findict.net',
+  },
 ]
