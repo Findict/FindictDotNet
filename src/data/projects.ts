@@ -16,4 +16,9 @@ export const projects: Project[] = [
     description: 'A site for Blood on the Clocktower, the social deduction game.',
     url: 'https://botc.findict.net',
   },
+  {
+    name: 'Scoring',
+    description: 'A scoring app for various board and card games.',
+    url: 'https://scoring.findict.net',
+  },
 ]
